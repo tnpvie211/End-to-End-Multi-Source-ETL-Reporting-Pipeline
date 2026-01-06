@@ -3,7 +3,7 @@ This project implements an end-to-end enterprise ETL and reporting system for in
 It ingests data from multiple internal sources, standardizes schemas, maintains historical snapshots, validates data quality, and generates automated analytical and regulatory reports.
 The platform supports claims, revenue, policies, users, partners, HR, and compliance analytics, enabling scalable and auditable insurance data workflows.
 
-## ETL Data Flow
+## ETL Data Pipeline
 Source Systems
 (ES, PostgreSQL, MongoDB, APIs, Files)
 -> Incremental Crawling & Extraction
@@ -11,21 +11,21 @@ Source Systems
 -> Data Validation & Auditing
 -> Reporting & Analytics
 
-## Data Source
+## Data Sources
 - Elasticsearch: Claims, policies, user activity indexes
 - PostgreSQL / MySQL: Core transactional insurance systems
 - MongoDB: Policy and insured-object documents
 - Internal APIs: Claim files, images, metadata
 - File systems: Claim images, documents, watermark validation
 
-## Tools
+## Tools & Technologies
 - Language: Python
 - Databases: PostgreSQL, MySQL, MongoDB
 - Search Engine: Elasticsearch
 - ORM & Migration: SQLAlchemy
 - Logging & Monitoring: Logstash
 
-## Workflow
+## Project Workflow
 1. Data Ingestion & Crawling
   - Incremental data extraction by time range
   - Multi-source ingestion (ES, SQL, NoSQL, APIs)
